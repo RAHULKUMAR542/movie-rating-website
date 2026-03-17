@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Rating App</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Movie Rating App</h1>
+    <input type="text" id="search" placeholder="Search movies...">
+    <div class="button-list">
+        <button onclick="sortMovies('title')">Sort by Title</button>
+        <button onclick="sortMovies('year')">Sort by Year</button>
+        <button onclick="sortMovies('rating')">Sort by Rating</button>
+        <button onclick="resetSort()">Reset</button>
+        <button onclick="showAddMovieForm()">Add Movie</button>
+        <button id="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </div>
+</header>
+
+<div id="add-movie-form" style="display: none;">
+    <h2>Add New Movie</h2>
+    <input type="text" id="movie-title" placeholder="Movie Title" required>
+    <input type="number" id="movie-year" placeholder="Release Year" required>
+    <input type="url" id="movie-poster" placeholder="Poster URL" required>
+    <button onclick="addMovie()">Add Movie</button>
+    <button onclick="hideAddMovieForm()">Cancel</button>
+</div>
+
+<main id="movie-list"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
